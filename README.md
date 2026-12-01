@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ark310.github.io"><img src="https://img.shields.io/badge/🌐_Interactive_Site-ark310.github.io-111111?style=flat-square" alt="🌐 Interactive Site-ark310.github.io"></a>
+  <a href="https://portfolio.khatris.ca"><img src="https://img.shields.io/badge/🌐_Interactive_Site-portfolio.khatris.ca-111111?style=flat-square" alt="🌐 Interactive Site-portfolio.khatris.ca"></a>
   <a href="https://github.com/Ark310/experience"><img src="https://img.shields.io/badge/💼_Experience-Work_History-6f42c1?style=flat-square" alt="💼 Experience-Work History"></a>
   <a href="mailto:abdulraqeebkhatri310@gmail.com"><img src="https://img.shields.io/badge/Email-abdulraqeebkhatri310@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email-abdulraqeebkhatri310@gmail.com"></a>
   <a href="https://www.linkedin.com/in/abdulraqeebkhatri"><img src="https://img.shields.io/badge/LinkedIn-abdulraqeebkhatri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn-abdulraqeebkhatri"></a>
@@ -19,7 +19,7 @@
 > ### 🧭 Start here
 > | If you have… | Go to |
 > |---|---|
-> | **30 seconds** | 🌐 [The interactive site](https://ark310.github.io): journey, project explorer, skills (press <kbd>~</kbd> for terminal mode) |
+> | **30 seconds** | 🌐 [The interactive site](https://portfolio.khatris.ca): journey, project explorer, skills (press <kbd>~</kbd> for terminal mode) |
 > | **2 minutes** | 💼 [Experience](https://github.com/Ark310/experience): roles, impact numbers, skills matrix |
 > | **5 minutes** | ⭐ [ClearScreen](https://github.com/Ark310/clearscreen) · [Enterprise Knowledge Platform](https://github.com/Ark310/enterprise-knowledge-platform) · [Reporting Tools Suite](https://github.com/Ark310/reporting-tools-suite) |
 > | **The full picture** | 🗂️ [Project gallery](#gallery) below: 40 projects, each with *why I built it* and *impact* |
@@ -378,7 +378,7 @@ I'm especially interested in opportunities where I can combine **hands-on suppor
 
 ## 📫 Connect With Me
 
-- **Site:** [ark310.github.io](https://ark310.github.io)
+- **Site:** [portfolio.khatris.ca](https://portfolio.khatris.ca)
 - **LinkedIn:** [linkedin.com/in/abdulraqeebkhatri](https://linkedin.com/in/abdulraqeebkhatri)
 - **GitHub:** [github.com/Ark310](https://github.com/Ark310)
 - **Email:** [abdulraqeebkhatri310@gmail.com](mailto:abdulraqeebkhatri310@gmail.com)
